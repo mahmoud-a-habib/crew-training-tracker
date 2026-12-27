@@ -39,3 +39,7 @@ Demo data only.
 ![Employees](screenshots/02-employees.png)
 ![Certificates](screenshots/03-certificates.png)
 ![Alerts](screenshots/04-alerts.png)
+
+## Code
+
+Sanitized source is in [`src/`](src/): the PWA (HTML/CSS/JavaScript), the Google Apps Script backend (`src/apps-script/Code.gs`), and [`src/SETUP.md`](src/SETUP.md) with setup notes. It runs locally with fictional demo data; sync secret, spreadsheet ID, Web App URL, and alert email are placeholders.
